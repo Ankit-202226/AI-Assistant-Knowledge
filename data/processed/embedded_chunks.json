@@ -1,0 +1,21 @@
+[
+{
+"text":"FloCard is a digital business identity platform.",
+"source":"flocard.txt"
+},
+
+{
+"text":"Onboarding includes Git setup and release management.",
+"source":"onboarding.txt"
+},
+
+{
+"text":"Release process includes testing deployment and monitoring.",
+"source":"release.txt"
+},
+
+{
+"text":"RAG pipeline retrieves context and generates answers.",
+"source":"rag.txt"
+}
+]

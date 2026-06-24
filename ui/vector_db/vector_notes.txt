@@ -1,0 +1,25 @@
+Vector Database
+
+Stores:
+
+Embeddings
+
+Purpose:
+
+Semantic Search
+
+Example:
+
+Question
+
+↓
+
+Convert to Vector
+
+↓
+
+Compare Similarity
+
+↓
+
+Return Top Chunks

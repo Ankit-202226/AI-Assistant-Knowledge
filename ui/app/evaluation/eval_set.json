@@ -1,0 +1,14 @@
+[
+{
+"question":"What is FloCard?",
+"expected":"business"
+},
+{
+"question":"Explain onboarding",
+"expected":"setup"
+},
+{
+"question":"Explain release process",
+"expected":"testing"
+}
+]

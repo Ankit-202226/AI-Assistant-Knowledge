@@ -1,0 +1,5 @@
+FloCard is a digital business identity platform.
+
+Users can create profiles and connect with others efficiently.
+
+Cards can be shared instantly.
